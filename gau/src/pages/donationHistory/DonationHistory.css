@@ -1,0 +1,22 @@
+.donation-history-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.donation-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.donation-table th,
+.donation-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.donation-table th {
+  background-color: #f7f7f7;
+}

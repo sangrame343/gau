@@ -1,0 +1,89 @@
+.recent-donations-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.recent-donations-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #2d3748;
+}
+
+.donation-cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.donation-card {
+  position: relative;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.donation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.donation-donor {
+  font-size: 1.25rem;
+  color: #2b6cb0;
+  margin-bottom: 0.5rem;
+}
+
+.donation-info {
+  color: #4a5568;
+  margin: 0.25rem 0;
+}
+
+.donation-message {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #2d3748;
+}
+
+.donation-date {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.donation-avatar {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.load-more-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.load-more-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.load-more-btn:hover {
+  background-color: #22598b;
+}
+
+.loading-text {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #555;
+}

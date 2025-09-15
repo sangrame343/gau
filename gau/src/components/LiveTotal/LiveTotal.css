@@ -1,0 +1,19 @@
+.live-total {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: #fff8f0;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 105, 135, 0.3);
+  color: #e91e63;
+  z-index: 1000;
+}
+
+.total-amount {
+  color: #d6336c;
+  font-size: 1.8rem;
+}

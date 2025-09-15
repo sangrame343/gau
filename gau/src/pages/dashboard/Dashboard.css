@@ -1,0 +1,35 @@
+.dashboard-container {
+  max-width: 600px;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.dashboard-container h1 {
+  margin-bottom: 20px;
+  color: #154f84;
+}
+
+.dashboard-container p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.logout-btn {
+  margin-top: 30px;
+  background: #154f84;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #113d68;
+}

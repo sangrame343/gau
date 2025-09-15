@@ -1,0 +1,41 @@
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background-color: #2d3748;
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.admin-sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-sidebar li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.admin-sidebar li:hover,
+.admin-sidebar li.active {
+  background-color: #4a5568;
+  border-radius: 6px;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 20px;
+  background: #f9f9f9;
+}

@@ -1,0 +1,192 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-container {
+  display: flex;
+  width: 800px;
+  max-width: 95%;
+  height: 520px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.5s ease;
+  position: relative;
+}
+
+/* Left Column with Image */
+.modal-left {
+  width: 45%;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.modal-left .cow-img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin-bottom: 20px;
+  animation: floatCow 3s ease-in-out infinite;
+}
+
+.modal-left h3 {
+  font-size: 1.2rem;
+  color: #154f84;
+}
+
+/* Right Column with Forms */
+.modal-right {
+  width: 55%;
+  padding: 30px 40px;
+  background: #ffffff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #777;
+  transition: color 0.3s ease;
+}
+.close-btn:hover {
+  color: #000;
+}
+
+/* Tabs */
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.tab-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 1rem;
+  border: none;
+  background: #f1f1f1;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.tab-buttons .active {
+  background: #154f84;
+  color: white;
+}
+
+/* Forms */
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.form-section h2 {
+  font-size: 1.4rem;
+  color: #154f84;
+}
+
+.form-section input {
+  padding: 10px 14px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: border 0.3s;
+}
+.form-section input:focus {
+  outline: none;
+  border-color: #154f84;
+}
+
+.form-section button {
+  padding: 10px;
+  background: #154f84;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.form-section button:hover {
+  background: #123b67;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes floatCow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modal-container {
+    flex-direction: column;
+    height: auto;
+    max-height: 90vh;
+  }
+  .modal-left,
+  .modal-right {
+    width: 100%;
+    padding: 20px;
+  }
+  .modal-left {
+    display: none;
+  }
+}
